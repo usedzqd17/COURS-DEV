@@ -23,3 +23,48 @@ order by genre
 -> permet de reduire a une fois les donnée ( fantastique qui apprait plusieurs fois par ex) et pour les trier dans l'ordre alphab
 ------------------
 nhhbk
+------------------
+SELECT count(*) 
+FROM Film
+WHERE nom_realisateur = "Cameron"
+
+-> permet de compter le nombre de films réalisés par Cameron
+------------------
+SELECT ville, count(*)
+FROM `patients`
+group by ville
+
+-> permet de compter le nombre de patients dans chaque ville
+------------------
+SELECT ville, count(*)
+FROM `patients`
+WHERE sexe = "M"
+group by ville
+having count(*) > 1
+
+-> compte les patients hommes par ville et garde uniquement les villes qui en ont plus d'un
+------------------
+SELECT designation
+FROM `medicaments`
+WHERE prix = (SELECT max(prix)
+             FROM medicaments)
+
+-> affiche le ou les médicaments ayant le prix le plus élevé
+
+
+
+---
+
+TP2 : SELECT max(recettes) FROM film
+
+SELECT SUM(recettes)
+FROM Film
+WHERE nom_realisateur = "Cameron"
+
+
+------------------
+SELECT SUM(recettes)
+FROM Film
+WHERE nom_realisateur = "Cameron"
+
+-> affiche la somme des recettes des films réalisés par Cameron
