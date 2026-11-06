@@ -21,3 +21,5 @@ SELECT DISTINCT genre from film
 order by genre
 
 -> permet de reduire a une fois les donnée ( fantastique qui apprait plusieurs fois par ex) et pour les trier dans l'ordre alphab
+------------------
+nhhbk
