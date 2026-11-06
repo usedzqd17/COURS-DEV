@@ -1,0 +1,23 @@
+trvail SQL sur base de donnée 
+-> LDD
+-> LMD
+-> LCD  
+-------------------------
+SELECT * FROM film 
+WHERE genre = "animation"
+
+order by titre
+
+-> afficher juste les films animation et trier par ordre de titre
+---------------------------
+SELECT * FROM film 
+WHERE genre = "animation"
+and recettes > 800
+order by titre
+
+-> permet de rajouter une conddition pour les receettes superieures a 800M
+------------------
+SELECT DISTINCT genre from film 
+order by genre
+
+-> permet de reduire a une fois les donnée ( fantastique qui apprait plusieurs fois par ex) et pour les trier dans l'ordre alphab
